@@ -1,0 +1,6 @@
+{
+  "name": "Offers Gathered",
+  "description": "AI-powered price comparison and offer aggregation platform featuring dynamic tracker, smart search, price drop alerts, and shopping recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
